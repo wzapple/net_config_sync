@@ -1,18 +1,4 @@
 proxies:
-- name: VMESS-6c6c42a941de
-  server: 141.101.115.136
-  port: 443
-  type: vmess
-  uuid: fcfaec91-6096-44d8-956c-7868d9e874b1
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: lg1.cfcdn1.xyz
 - name: VMESS-71d12764defc
   server: 203.30.190.190
   port: 443
@@ -27,106 +13,6 @@ proxies:
     path: /
     headers:
       Host: lg1.trump2023.us
-- name: VMESS-2ce626db0534
-  server: 198.41.200.200
-  port: 443
-  type: vmess
-  uuid: beea3e84-d0ca-4a2e-acd3-d175ee431ec5
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: guil.tk
-- name: VMESS-306b79ec5055
-  server: 188.114.99.11
-  port: 443
-  type: vmess
-  uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-- name: VMESS-83dacd205b9b
-  server: 141.101.115.121
-  port: 443
-  type: vmess
-  uuid: 91646f9a-b4e9-4aca-bfe3-8892b3e58fe7
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: lg30.cfcdn3.xyz
-- name: VMESS-92e83bb4a0e8
-  server: 23.227.38.38
-  port: 443
-  type: vmess
-  uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: lg1.trump2023.us
-- name: VMESS-d53d64d9fe6c
-  server: 172.66.0.1
-  port: 443
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: SS-1f2ff8d0e648
-  server: 15.204.247.124
-  port: 2375
-  type: ss
-  cipher: aes-256-gcm
-  password: faBAoD54k87UJG7
-- name: SS-f9a0f6124e32
-  server: 15.204.246.132
-  port: 7307
-  type: ss
-  cipher: aes-256-gcm
-  password: FoOiGlkAA9yPEGP
-- name: VMESS-ac943d007241
-  server: 172.64.154.222
-  port: 443
-  type: vmess
-  uuid: fcfaec91-6096-44d8-956c-7868d9e874b1
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: lg1.cfcdn1.xyz
-- name: SS-894c6f0783be
-  server: 172.111.38.72
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: VMESS-5945a173af90
   server: 203.24.108.8
   port: 443
@@ -141,84 +27,6 @@ proxies:
     path: /
     headers:
       Host: lg1.trump2023.us
-- name: VMESS-6b1a9673a6fe
-  server: 141.101.114.20
-  port: 443
-  type: vmess
-  uuid: 176b598f-445b-41ac-9d2a-430c5c4df26a
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: clash1.trump2023.net
-- name: SS-8f375ac5803f
-  server: 15.204.233.41
-  port: 8882
-  type: ss
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
-- name: VMESS-199c2a0ba9e0
-  server: 141.101.114.120
-  port: 443
-  type: vmess
-  uuid: 33aa57df-1c93-4318-9fce-e850437ee781
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: lg1.cfcdn3.xyz
-- name: SS-6ee7dddd6261
-  server: 15.204.247.244
-  port: 443
-  type: ss
-  cipher: aes-256-gcm
-  password: pKEW8JPByTVTLtM
-- name: VMESS-2af842136a40
-  server: 141.101.114.150
-  port: 443
-  type: vmess
-  uuid: 5f64fa65-7b14-49c5-954d-aa15c6bfcacd
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: clash6.ssr-free.xyz
-- name: SS-84f96d101af2
-  server: 38.91.100.39
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: SS-316955220d8b
-  server: 45.86.51.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: SS-2b6511b7421a
-  server: 185.230.230.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: SS-793635766ef1
-  server: 198.98.53.130
-  port: 443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: eDfN7SODQceIOmIAbtJJtK
 - name: VMESS-ed8f949e00b5
   type: vmess
   server: 104.21.82.183
@@ -232,38 +40,54 @@ proxies:
     path: /
     headers:
       Host: server26.beheshtbaneh.com
-- name: SS-91efd066a8b2
-  server: 193.151.163.18
+- name: VMESS-306b79ec5055
+  server: 188.114.99.11
+  port: 443
+  type: vmess
+  uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+- name: VMESS-950bc4844405
+  server: 104.25.52.187
+  port: 443
+  type: vmess
+  uuid: 4cdb016f-f14e-30b3-97d6-453c741a5c80
+  alterId: 1
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 104.25.52.187
+- name: VMESS-92e83bb4a0e8
+  server: 23.227.38.38
+  port: 443
+  type: vmess
+  uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: lg1.trump2023.us
+- name: SS-698e212810cb
+  server: 38.128.66.32
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: SS-569af469695d
-  server: 51.222.141.125
-  port: 445
-  type: ss
-  cipher: aes-256-gcm
-  password: zDNVedRFPQexG9v
-- name: SS-47517da612ee
-  server: 51.79.49.116
-  port: 8882
-  type: ss
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
-- name: SS-7a3812c7c5df
-  server: 51.79.85.185
-  port: 8118
-  type: ss
-  cipher: aes-256-gcm
-  password: cdBIDV42DCwnfIN
-- name: SS-9445f35dbbed
-  server: 51.222.12.127
-  port: 445
-  type: ss
-  cipher: aes-256-gcm
-  password: zDNVedRFPQexG9v
-- name: SS-47e06b976788
-  server: 149.40.57.133
+- name: SS-e252d42bbc16
+  server: 137.184.89.151
   port: 19999
   type: ss
   cipher: aes-256-gcm
@@ -288,38 +112,68 @@ proxies:
     path: /77848824
     headers:
       Host: zheshiscp.com
-- name: SS-3d5509d0a859
-  server: 149.40.57.138
+- name: SS-e4891f040b2d
+  server: 38.22.17.219
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: SS-431081f33797
-  server: 38.91.107.188
+- name: SS-05726b5486f2
+  server: 38.22.17.129
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: SS-8f95b3a219d3
-  server: 137.184.174.93
-  port: 8080
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: SS-f0aff5d44fae
-  server: 162.251.62.31
+- name: SS-c872ac151609
+  server: 38.121.43.225
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: SS-698e212810cb
-  server: 38.128.66.32
+- name: SS-f56a46cdb266
+  server: 167.88.63.99
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: SS-d94bf29dae94
-  server: 149.40.57.134
+- name: SS-fc28683d087b
+  server: 172.111.36.123
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: SS-c0862e2e0724
+  server: 38.121.43.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: SS-e495d662abac
+  server: 38.121.43.231
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: SS-cff500f5cf29
+  server: 173.244.56.9
+  port: 443
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: SS-436624e2ee19
+  server: 173.244.56.6
+  port: 443
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: SS-90e7ced46e96
+  server: 95.215.201.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: SS-9d1044c36d88
+  server: 23.150.152.38
   port: 19999
   type: ss
   cipher: aes-256-gcm
@@ -338,26 +192,128 @@ proxies:
     path: /
     headers:
       Host: scw.cloudflare.quest
-- name: SS-c0862e2e0724
-  server: 38.121.43.18
+- name: SS-316955220d8b
+  server: 45.86.51.18
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: SS-e495d662abac
-  server: 38.121.43.231
+- name: SS-894c6f0783be
+  server: 172.111.38.72
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: SS-2b6511b7421a
+  server: 185.230.230.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: SS-6edccc37290c
+  server: 169.197.142.68
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: SS-793635766ef1
+  server: 198.98.53.130
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: eDfN7SODQceIOmIAbtJJtK
+- name: SS-91efd066a8b2
+  server: 193.151.163.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: SS-1f2ff8d0e648
+  server: 15.204.247.124
+  port: 2375
+  type: ss
+  cipher: aes-256-gcm
+  password: faBAoD54k87UJG7
+- name: SS-6ee7dddd6261
+  server: 15.204.247.244
+  port: 443
+  type: ss
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+- name: SS-513f4bdcb852
+  server: 15.204.246.108
+  port: 8881
+  type: ss
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+- name: SS-8f375ac5803f
+  server: 15.204.233.41
+  port: 8882
+  type: ss
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+- name: SS-2e5648c54f12
+  server: 15.204.247.206
+  port: 4444
+  type: ss
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+- name: SS-47517da612ee
+  server: 51.79.49.116
+  port: 8882
+  type: ss
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
 - name: SS-9d547e65eab9
   server: 51.222.136.236
   port: 8882
   type: ss
   cipher: aes-256-gcm
   password: kDWvXYZoTBcGkC4
-- name: SS-05726b5486f2
-  server: 38.22.17.129
+- name: SS-84f96d101af2
+  server: 38.91.100.39
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: SS-9445f35dbbed
+  server: 51.222.12.127
+  port: 445
+  type: ss
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+- name: SS-7a3812c7c5df
+  server: 51.79.85.185
+  port: 8118
+  type: ss
+  cipher: aes-256-gcm
+  password: cdBIDV42DCwnfIN
+- name: SS-a78fe6aeb728
+  server: 51.222.155.113
+  port: 5601
+  type: ss
+  cipher: aes-256-gcm
+  password: Y6R9pAtvxxzmGC
+- name: SS-569af469695d
+  server: 51.222.141.125
+  port: 445
+  type: ss
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+- name: SS-3a1728bc53e9
+  server: 193.151.160.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: SS-431081f33797
+  server: 38.91.107.188
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: SS-f0aff5d44fae
+  server: 162.251.62.31
   port: 19999
   type: ss
   cipher: aes-256-gcm
@@ -368,234 +324,44 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: SS-3a1728bc53e9
-  server: 193.151.160.9
+- name: SS-0489c025c4d6
+  server: 138.197.89.234
+  port: 28960
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: DZRy4Q3QH0jUGfKFl2jDCZ
+- name: SS-8f95b3a219d3
+  server: 137.184.174.93
+  port: 8080
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: SS-3d5509d0a859
+  server: 149.40.57.138
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: VMESS-0e7c531d2696
-  type: vmess
-  server: www.darkroom.lol
-  port: 8080
-  uuid: 22826b44-5c1a-4b4b-dbaa-83a2e8bd95f0
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: false
-  ws-opts:
-    path: /
-    headers:
-      Host: www.darkroom.lol
+- name: SS-47e06b976788
+  server: 149.40.57.133
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: SS-d94bf29dae94
+  server: 149.40.57.134
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: SS-4964f2f90fd3
   server: 84.20.27.183
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: SS-f56a46cdb266
-  server: 167.88.63.99
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: SS-e4891f040b2d
-  server: 38.22.17.219
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: VMESS-9232f19ca78d
-  server: avgobeat.org
-  port: 443
-  type: vmess
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  servername: 🇺🇸US-204.28.128.85-0328 | 0.0MB
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: avgobeat.org
-- name: SS-fc28683d087b
-  server: 172.111.36.123
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: SS-c872ac151609
-  server: 38.121.43.225
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: SS-2e5648c54f12
-  server: 15.204.247.206
-  port: 4444
-  type: ss
-  cipher: aes-256-gcm
-  password: pKEW8JPByTVTLtM
-- name: SS-cff500f5cf29
-  server: 173.244.56.9
-  port: 443
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: SS-90e7ced46e96
-  server: 95.215.201.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: SS-436624e2ee19
-  server: 173.244.56.6
-  port: 443
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: SS-9d1044c36d88
-  server: 23.150.152.38
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: SS-e252d42bbc16
-  server: 137.184.89.151
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: SS-513f4bdcb852
-  server: 15.204.246.108
-  port: 8881
-  type: ss
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
-- name: SS-6edccc37290c
-  server: 169.197.142.68
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: SS-512f050aa579
-  server: 5.188.181.201
-  port: 9019
-  type: ss
-  cipher: aes-256-cfb
-  password: GA9KzeEgvfxNrgmM
-- name: SS-1981ac79af4f
-  server: 5.188.181.201
-  port: 9037
-  type: ss
-  cipher: aes-256-cfb
-  password: TN2YqghxeFDKZfLU
-- name: SS-0a84d14b5d3c
-  server: 5.188.181.201
-  port: 9030
-  type: ss
-  cipher: aes-256-cfb
-  password: GeregetR8cvQHzYr
-- name: SS-32889d70171f
-  server: 5.188.181.201
-  port: 9031
-  type: ss
-  cipher: aes-256-cfb
-  password: BwcAUZk8hUFAkDGN
-- name: SS-85003718d17b
-  server: 5.188.181.201
-  port: 9041
-  type: ss
-  cipher: aes-256-cfb
-  password: U6qnYRhfyDmn8sgn
-- name: SS-e69beb28aba2
-  server: 5.188.181.201
-  port: 9014
-  type: ss
-  cipher: aes-256-cfb
-  password: KnJGad3FqTvjqbaX
-- name: SS-e5df8a61beb8
-  server: 5.188.181.201
-  port: 9011
-  type: ss
-  cipher: aes-256-cfb
-  password: M3t2ZEQcMGRWBjRa
-- name: SS-14d88f46ae71
-  server: 5.188.181.201
-  port: 9025
-  type: ss
-  cipher: aes-256-cfb
-  password: XPtzA9sCug3SPR4c
-- name: SS-7bea110ac09f
-  server: 5.188.181.201
-  port: 9001
-  type: ss
-  cipher: aes-256-cfb
-  password: UkXRsXvR6buDMG2Y
-- name: SS-f52b09ee3a96
-  server: 5.188.181.201
-  port: 9005
-  type: ss
-  cipher: aes-256-cfb
-  password: ZET59LF6DvCC8KVt
-- name: SS-1d993c00fa4f
-  server: 5.188.181.201
-  port: 9040
-  type: ss
-  cipher: aes-256-cfb
-  password: p9z5BVADH2YFs3MN
-- name: SS-0c454e9ec16d
-  server: 5.188.181.201
-  port: 9054
-  type: ss
-  cipher: aes-256-cfb
-  password: VcFuyXvND2yQWSFY
-- name: SS-6d457e800350
-  server: 5.188.181.201
-  port: 9027
-  type: ss
-  cipher: aes-256-cfb
-  password: EXN3S3eQpjE7EJu8
-- name: SS-90a568ec00c7
-  server: 5.188.181.201
-  port: 9029
-  type: ss
-  cipher: aes-256-cfb
-  password: dU3DSNS8wYPXzEKw
-- name: SS-73337896c036
-  server: 198.244.201.129
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: SS-7ae6939feee8
-  server: 198.244.202.215
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: VMESS-a86291d4ebf5
-  server: 51.75.160.126
-  port: 80
-  type: vmess
-  uuid: b739a204-ea0d-428b-bbf5-a632ec05edcf
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-- name: SS-2b01c1a7a5d6
-  server: 94.156.250.148
-  port: 7001
-  type: ss
-  cipher: aes-256-gcm
-  password: RexnBgU7EV5ADxG
-- name: SS-b6859b333e3e
-  server: 38.114.120.221
+- name: SS-69de6332fcdc
+  server: 185.176.206.9
   port: 19999
   type: ss
   cipher: aes-256-gcm
@@ -606,18 +372,180 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: SS-b6859b333e3e
+  server: 38.114.120.221
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: SS-e9d3259fec64
+  server: 141.98.101.181
+  port: 443
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: SS-27f5e7a05af0
+  server: 141.98.101.179
+  port: 443
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: SS-6e42d88a9c3a
+  server: 151.241.19.29
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: SS-b7029cc358dd
   server: 146.70.61.37
   port: 8080
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: SS-69de6332fcdc
-  server: 185.176.206.9
+- name: SS-789ca81c8d61
+  server: 167.17.64.22
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: SS-cd748497bf98
+  server: 167.17.64.175
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: SS-7ae6939feee8
+  server: 198.244.202.215
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: SS-2b01c1a7a5d6
+  server: 94.156.250.148
+  port: 7001
+  type: ss
+  cipher: aes-256-gcm
+  password: RexnBgU7EV5ADxG
+- name: SS-8a164099df0c
+  server: 109.201.152.181
+  port: 443
+  type: ss
+  cipher: aes-128-cfb
+  password: shadowsocks
+- name: SS-e4836638850b
+  server: 141.98.101.182
+  port: 443
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: SS-73337896c036
+  server: 198.244.201.129
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: SS-918287ccc386
+  server: 23.230.52.119
+  port: 42878
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
+- name: VMESS-e364991ab334
+  server: 168.110.63.247
+  port: 8081
+  type: vmess
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+- name: SS-c9a0cc7f45a6
+  server: 168.138.205.100
+  port: 53758
+  type: ss
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+- name: SS-f52b09ee3a96
+  server: 5.188.181.201
+  port: 9005
+  type: ss
+  cipher: aes-256-cfb
+  password: ZET59LF6DvCC8KVt
+- name: SS-a2854e4735ca
+  server: 172.99.189.142
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: SS-25dd6d2a9a81
+  server: 151.241.19.36
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: SS-7bea110ac09f
+  server: 5.188.181.201
+  port: 9001
+  type: ss
+  cipher: aes-256-cfb
+  password: UkXRsXvR6buDMG2Y
+- name: SS-f2fbe24770c3
+  server: 38.109.228.110
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: SS-0a84d14b5d3c
+  server: 5.188.181.201
+  port: 9030
+  type: ss
+  cipher: aes-256-cfb
+  password: GeregetR8cvQHzYr
+- name: SS-858829130fae
+  server: 167.17.64.27
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: SS-e5df8a61beb8
+  server: 5.188.181.201
+  port: 9011
+  type: ss
+  cipher: aes-256-cfb
+  password: M3t2ZEQcMGRWBjRa
+- name: SS-90a568ec00c7
+  server: 5.188.181.201
+  port: 9029
+  type: ss
+  cipher: aes-256-cfb
+  password: dU3DSNS8wYPXzEKw
+- name: SS-14d88f46ae71
+  server: 5.188.181.201
+  port: 9025
+  type: ss
+  cipher: aes-256-cfb
+  password: XPtzA9sCug3SPR4c
+- name: SS-1981ac79af4f
+  server: 5.188.181.201
+  port: 9037
+  type: ss
+  cipher: aes-256-cfb
+  password: TN2YqghxeFDKZfLU
+- name: SS-6fe7cf9b6c17
+  server: 23.162.152.22
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: SS-512f050aa579
+  server: 5.188.181.201
+  port: 9019
+  type: ss
+  cipher: aes-256-cfb
+  password: GA9KzeEgvfxNrgmM
 proxy-groups:
 - name: Google
   type: url-test
@@ -629,86 +557,86 @@ proxy-groups:
   tolerance: 50
   lazy: false
   proxies: &id001
-  - VMESS-6c6c42a941de
   - VMESS-71d12764defc
-  - VMESS-2ce626db0534
-  - VMESS-306b79ec5055
-  - VMESS-83dacd205b9b
-  - VMESS-92e83bb4a0e8
-  - VMESS-d53d64d9fe6c
-  - SS-1f2ff8d0e648
-  - SS-f9a0f6124e32
-  - VMESS-ac943d007241
-  - SS-894c6f0783be
   - VMESS-5945a173af90
-  - VMESS-6b1a9673a6fe
-  - SS-8f375ac5803f
-  - VMESS-199c2a0ba9e0
-  - SS-6ee7dddd6261
-  - VMESS-2af842136a40
-  - SS-84f96d101af2
-  - SS-316955220d8b
-  - SS-2b6511b7421a
-  - SS-793635766ef1
   - VMESS-ed8f949e00b5
-  - SS-91efd066a8b2
-  - SS-569af469695d
-  - SS-47517da612ee
-  - SS-7a3812c7c5df
-  - SS-9445f35dbbed
-  - SS-47e06b976788
+  - VMESS-306b79ec5055
+  - VMESS-950bc4844405
+  - VMESS-92e83bb4a0e8
+  - SS-698e212810cb
+  - SS-e252d42bbc16
   - SS-75b7971c282e
   - VMESS-064b072dff01
-  - SS-3d5509d0a859
-  - SS-431081f33797
-  - SS-8f95b3a219d3
-  - SS-f0aff5d44fae
-  - SS-698e212810cb
-  - SS-d94bf29dae94
-  - VMESS-0968651672ea
+  - SS-e4891f040b2d
+  - SS-05726b5486f2
+  - SS-c872ac151609
+  - SS-f56a46cdb266
+  - SS-fc28683d087b
   - SS-c0862e2e0724
   - SS-e495d662abac
-  - SS-9d547e65eab9
-  - SS-05726b5486f2
-  - SS-6baf350e513f
-  - SS-3a1728bc53e9
-  - VMESS-0e7c531d2696
-  - SS-4964f2f90fd3
-  - SS-f56a46cdb266
-  - SS-e4891f040b2d
-  - VMESS-9232f19ca78d
-  - SS-fc28683d087b
-  - SS-c872ac151609
-  - SS-2e5648c54f12
   - SS-cff500f5cf29
-  - SS-90e7ced46e96
   - SS-436624e2ee19
+  - SS-90e7ced46e96
   - SS-9d1044c36d88
-  - SS-e252d42bbc16
-  - SS-513f4bdcb852
+  - VMESS-0968651672ea
+  - SS-316955220d8b
+  - SS-894c6f0783be
+  - SS-2b6511b7421a
   - SS-6edccc37290c
-  - SS-512f050aa579
-  - SS-1981ac79af4f
-  - SS-0a84d14b5d3c
-  - SS-32889d70171f
-  - SS-85003718d17b
-  - SS-e69beb28aba2
-  - SS-e5df8a61beb8
-  - SS-14d88f46ae71
-  - SS-7bea110ac09f
-  - SS-f52b09ee3a96
-  - SS-1d993c00fa4f
-  - SS-0c454e9ec16d
-  - SS-6d457e800350
-  - SS-90a568ec00c7
-  - SS-73337896c036
-  - SS-7ae6939feee8
-  - VMESS-a86291d4ebf5
-  - SS-2b01c1a7a5d6
-  - SS-b6859b333e3e
-  - SS-56a0edbbfea6
-  - SS-b7029cc358dd
+  - SS-793635766ef1
+  - SS-91efd066a8b2
+  - SS-1f2ff8d0e648
+  - SS-6ee7dddd6261
+  - SS-513f4bdcb852
+  - SS-8f375ac5803f
+  - SS-2e5648c54f12
+  - SS-47517da612ee
+  - SS-9d547e65eab9
+  - SS-84f96d101af2
+  - SS-9445f35dbbed
+  - SS-7a3812c7c5df
+  - SS-a78fe6aeb728
+  - SS-569af469695d
+  - SS-3a1728bc53e9
+  - SS-431081f33797
+  - SS-f0aff5d44fae
+  - SS-6baf350e513f
+  - SS-0489c025c4d6
+  - SS-8f95b3a219d3
+  - SS-3d5509d0a859
+  - SS-47e06b976788
+  - SS-d94bf29dae94
+  - SS-4964f2f90fd3
   - SS-69de6332fcdc
+  - SS-56a0edbbfea6
+  - SS-b6859b333e3e
+  - SS-e9d3259fec64
+  - SS-27f5e7a05af0
+  - SS-6e42d88a9c3a
+  - SS-b7029cc358dd
+  - SS-789ca81c8d61
+  - SS-cd748497bf98
+  - SS-7ae6939feee8
+  - SS-2b01c1a7a5d6
+  - SS-8a164099df0c
+  - SS-e4836638850b
+  - SS-73337896c036
+  - SS-918287ccc386
+  - VMESS-e364991ab334
+  - SS-c9a0cc7f45a6
+  - SS-f52b09ee3a96
+  - SS-a2854e4735ca
+  - SS-25dd6d2a9a81
+  - SS-7bea110ac09f
+  - SS-f2fbe24770c3
+  - SS-0a84d14b5d3c
+  - SS-858829130fae
+  - SS-e5df8a61beb8
+  - SS-90a568ec00c7
+  - SS-14d88f46ae71
+  - SS-1981ac79af4f
+  - SS-6fe7cf9b6c17
+  - SS-512f050aa579
 - name: Telegram
   type: url-test
   url: https://web.telegram.org/
@@ -753,338 +681,338 @@ proxy-groups:
   type: select
   proxies:
   - YouTube自动优选
-  - VMESS-6c6c42a941de
   - VMESS-71d12764defc
-  - VMESS-2ce626db0534
-  - VMESS-306b79ec5055
-  - VMESS-83dacd205b9b
-  - VMESS-92e83bb4a0e8
-  - VMESS-d53d64d9fe6c
-  - SS-1f2ff8d0e648
-  - SS-f9a0f6124e32
-  - VMESS-ac943d007241
-  - SS-894c6f0783be
   - VMESS-5945a173af90
-  - VMESS-6b1a9673a6fe
-  - SS-8f375ac5803f
-  - VMESS-199c2a0ba9e0
-  - SS-6ee7dddd6261
-  - VMESS-2af842136a40
-  - SS-84f96d101af2
-  - SS-316955220d8b
-  - SS-2b6511b7421a
-  - SS-793635766ef1
   - VMESS-ed8f949e00b5
-  - SS-91efd066a8b2
-  - SS-569af469695d
-  - SS-47517da612ee
-  - SS-7a3812c7c5df
-  - SS-9445f35dbbed
-  - SS-47e06b976788
+  - VMESS-306b79ec5055
+  - VMESS-950bc4844405
+  - VMESS-92e83bb4a0e8
+  - SS-698e212810cb
+  - SS-e252d42bbc16
   - SS-75b7971c282e
   - VMESS-064b072dff01
-  - SS-3d5509d0a859
-  - SS-431081f33797
-  - SS-8f95b3a219d3
-  - SS-f0aff5d44fae
-  - SS-698e212810cb
-  - SS-d94bf29dae94
-  - VMESS-0968651672ea
+  - SS-e4891f040b2d
+  - SS-05726b5486f2
+  - SS-c872ac151609
+  - SS-f56a46cdb266
+  - SS-fc28683d087b
   - SS-c0862e2e0724
   - SS-e495d662abac
-  - SS-9d547e65eab9
-  - SS-05726b5486f2
-  - SS-6baf350e513f
-  - SS-3a1728bc53e9
-  - VMESS-0e7c531d2696
-  - SS-4964f2f90fd3
-  - SS-f56a46cdb266
-  - SS-e4891f040b2d
-  - VMESS-9232f19ca78d
-  - SS-fc28683d087b
-  - SS-c872ac151609
-  - SS-2e5648c54f12
   - SS-cff500f5cf29
-  - SS-90e7ced46e96
   - SS-436624e2ee19
+  - SS-90e7ced46e96
   - SS-9d1044c36d88
-  - SS-e252d42bbc16
-  - SS-513f4bdcb852
+  - VMESS-0968651672ea
+  - SS-316955220d8b
+  - SS-894c6f0783be
+  - SS-2b6511b7421a
   - SS-6edccc37290c
-  - SS-512f050aa579
-  - SS-1981ac79af4f
-  - SS-0a84d14b5d3c
-  - SS-32889d70171f
-  - SS-85003718d17b
-  - SS-e69beb28aba2
-  - SS-e5df8a61beb8
-  - SS-14d88f46ae71
-  - SS-7bea110ac09f
-  - SS-f52b09ee3a96
-  - SS-1d993c00fa4f
-  - SS-0c454e9ec16d
-  - SS-6d457e800350
-  - SS-90a568ec00c7
-  - SS-73337896c036
-  - SS-7ae6939feee8
-  - VMESS-a86291d4ebf5
-  - SS-2b01c1a7a5d6
-  - SS-b6859b333e3e
-  - SS-56a0edbbfea6
-  - SS-b7029cc358dd
+  - SS-793635766ef1
+  - SS-91efd066a8b2
+  - SS-1f2ff8d0e648
+  - SS-6ee7dddd6261
+  - SS-513f4bdcb852
+  - SS-8f375ac5803f
+  - SS-2e5648c54f12
+  - SS-47517da612ee
+  - SS-9d547e65eab9
+  - SS-84f96d101af2
+  - SS-9445f35dbbed
+  - SS-7a3812c7c5df
+  - SS-a78fe6aeb728
+  - SS-569af469695d
+  - SS-3a1728bc53e9
+  - SS-431081f33797
+  - SS-f0aff5d44fae
+  - SS-6baf350e513f
+  - SS-0489c025c4d6
+  - SS-8f95b3a219d3
+  - SS-3d5509d0a859
+  - SS-47e06b976788
+  - SS-d94bf29dae94
+  - SS-4964f2f90fd3
   - SS-69de6332fcdc
+  - SS-56a0edbbfea6
+  - SS-b6859b333e3e
+  - SS-e9d3259fec64
+  - SS-27f5e7a05af0
+  - SS-6e42d88a9c3a
+  - SS-b7029cc358dd
+  - SS-789ca81c8d61
+  - SS-cd748497bf98
+  - SS-7ae6939feee8
+  - SS-2b01c1a7a5d6
+  - SS-8a164099df0c
+  - SS-e4836638850b
+  - SS-73337896c036
+  - SS-918287ccc386
+  - VMESS-e364991ab334
+  - SS-c9a0cc7f45a6
+  - SS-f52b09ee3a96
+  - SS-a2854e4735ca
+  - SS-25dd6d2a9a81
+  - SS-7bea110ac09f
+  - SS-f2fbe24770c3
+  - SS-0a84d14b5d3c
+  - SS-858829130fae
+  - SS-e5df8a61beb8
+  - SS-90a568ec00c7
+  - SS-14d88f46ae71
+  - SS-1981ac79af4f
+  - SS-6fe7cf9b6c17
+  - SS-512f050aa579
 - name: GitHub
   type: select
   proxies:
   - GitHub自动优选
-  - VMESS-6c6c42a941de
   - VMESS-71d12764defc
-  - VMESS-2ce626db0534
-  - VMESS-306b79ec5055
-  - VMESS-83dacd205b9b
-  - VMESS-92e83bb4a0e8
-  - VMESS-d53d64d9fe6c
-  - SS-1f2ff8d0e648
-  - SS-f9a0f6124e32
-  - VMESS-ac943d007241
-  - SS-894c6f0783be
   - VMESS-5945a173af90
-  - VMESS-6b1a9673a6fe
-  - SS-8f375ac5803f
-  - VMESS-199c2a0ba9e0
-  - SS-6ee7dddd6261
-  - VMESS-2af842136a40
-  - SS-84f96d101af2
-  - SS-316955220d8b
-  - SS-2b6511b7421a
-  - SS-793635766ef1
   - VMESS-ed8f949e00b5
-  - SS-91efd066a8b2
-  - SS-569af469695d
-  - SS-47517da612ee
-  - SS-7a3812c7c5df
-  - SS-9445f35dbbed
-  - SS-47e06b976788
+  - VMESS-306b79ec5055
+  - VMESS-950bc4844405
+  - VMESS-92e83bb4a0e8
+  - SS-698e212810cb
+  - SS-e252d42bbc16
   - SS-75b7971c282e
   - VMESS-064b072dff01
-  - SS-3d5509d0a859
-  - SS-431081f33797
-  - SS-8f95b3a219d3
-  - SS-f0aff5d44fae
-  - SS-698e212810cb
-  - SS-d94bf29dae94
-  - VMESS-0968651672ea
+  - SS-e4891f040b2d
+  - SS-05726b5486f2
+  - SS-c872ac151609
+  - SS-f56a46cdb266
+  - SS-fc28683d087b
   - SS-c0862e2e0724
   - SS-e495d662abac
-  - SS-9d547e65eab9
-  - SS-05726b5486f2
-  - SS-6baf350e513f
-  - SS-3a1728bc53e9
-  - VMESS-0e7c531d2696
-  - SS-4964f2f90fd3
-  - SS-f56a46cdb266
-  - SS-e4891f040b2d
-  - VMESS-9232f19ca78d
-  - SS-fc28683d087b
-  - SS-c872ac151609
-  - SS-2e5648c54f12
   - SS-cff500f5cf29
-  - SS-90e7ced46e96
   - SS-436624e2ee19
+  - SS-90e7ced46e96
   - SS-9d1044c36d88
-  - SS-e252d42bbc16
-  - SS-513f4bdcb852
+  - VMESS-0968651672ea
+  - SS-316955220d8b
+  - SS-894c6f0783be
+  - SS-2b6511b7421a
   - SS-6edccc37290c
-  - SS-512f050aa579
-  - SS-1981ac79af4f
-  - SS-0a84d14b5d3c
-  - SS-32889d70171f
-  - SS-85003718d17b
-  - SS-e69beb28aba2
-  - SS-e5df8a61beb8
-  - SS-14d88f46ae71
-  - SS-7bea110ac09f
-  - SS-f52b09ee3a96
-  - SS-1d993c00fa4f
-  - SS-0c454e9ec16d
-  - SS-6d457e800350
-  - SS-90a568ec00c7
-  - SS-73337896c036
-  - SS-7ae6939feee8
-  - VMESS-a86291d4ebf5
-  - SS-2b01c1a7a5d6
-  - SS-b6859b333e3e
-  - SS-56a0edbbfea6
-  - SS-b7029cc358dd
+  - SS-793635766ef1
+  - SS-91efd066a8b2
+  - SS-1f2ff8d0e648
+  - SS-6ee7dddd6261
+  - SS-513f4bdcb852
+  - SS-8f375ac5803f
+  - SS-2e5648c54f12
+  - SS-47517da612ee
+  - SS-9d547e65eab9
+  - SS-84f96d101af2
+  - SS-9445f35dbbed
+  - SS-7a3812c7c5df
+  - SS-a78fe6aeb728
+  - SS-569af469695d
+  - SS-3a1728bc53e9
+  - SS-431081f33797
+  - SS-f0aff5d44fae
+  - SS-6baf350e513f
+  - SS-0489c025c4d6
+  - SS-8f95b3a219d3
+  - SS-3d5509d0a859
+  - SS-47e06b976788
+  - SS-d94bf29dae94
+  - SS-4964f2f90fd3
   - SS-69de6332fcdc
+  - SS-56a0edbbfea6
+  - SS-b6859b333e3e
+  - SS-e9d3259fec64
+  - SS-27f5e7a05af0
+  - SS-6e42d88a9c3a
+  - SS-b7029cc358dd
+  - SS-789ca81c8d61
+  - SS-cd748497bf98
+  - SS-7ae6939feee8
+  - SS-2b01c1a7a5d6
+  - SS-8a164099df0c
+  - SS-e4836638850b
+  - SS-73337896c036
+  - SS-918287ccc386
+  - VMESS-e364991ab334
+  - SS-c9a0cc7f45a6
+  - SS-f52b09ee3a96
+  - SS-a2854e4735ca
+  - SS-25dd6d2a9a81
+  - SS-7bea110ac09f
+  - SS-f2fbe24770c3
+  - SS-0a84d14b5d3c
+  - SS-858829130fae
+  - SS-e5df8a61beb8
+  - SS-90a568ec00c7
+  - SS-14d88f46ae71
+  - SS-1981ac79af4f
+  - SS-6fe7cf9b6c17
+  - SS-512f050aa579
 - name: 节点选择
   type: select
   proxies:
   - 自动选择
-  - VMESS-6c6c42a941de
   - VMESS-71d12764defc
-  - VMESS-2ce626db0534
-  - VMESS-306b79ec5055
-  - VMESS-83dacd205b9b
-  - VMESS-92e83bb4a0e8
-  - VMESS-d53d64d9fe6c
-  - SS-1f2ff8d0e648
-  - SS-f9a0f6124e32
-  - VMESS-ac943d007241
-  - SS-894c6f0783be
   - VMESS-5945a173af90
-  - VMESS-6b1a9673a6fe
-  - SS-8f375ac5803f
-  - VMESS-199c2a0ba9e0
-  - SS-6ee7dddd6261
-  - VMESS-2af842136a40
-  - SS-84f96d101af2
-  - SS-316955220d8b
-  - SS-2b6511b7421a
-  - SS-793635766ef1
   - VMESS-ed8f949e00b5
-  - SS-91efd066a8b2
-  - SS-569af469695d
-  - SS-47517da612ee
-  - SS-7a3812c7c5df
-  - SS-9445f35dbbed
-  - SS-47e06b976788
+  - VMESS-306b79ec5055
+  - VMESS-950bc4844405
+  - VMESS-92e83bb4a0e8
+  - SS-698e212810cb
+  - SS-e252d42bbc16
   - SS-75b7971c282e
   - VMESS-064b072dff01
-  - SS-3d5509d0a859
-  - SS-431081f33797
-  - SS-8f95b3a219d3
-  - SS-f0aff5d44fae
-  - SS-698e212810cb
-  - SS-d94bf29dae94
-  - VMESS-0968651672ea
+  - SS-e4891f040b2d
+  - SS-05726b5486f2
+  - SS-c872ac151609
+  - SS-f56a46cdb266
+  - SS-fc28683d087b
   - SS-c0862e2e0724
   - SS-e495d662abac
-  - SS-9d547e65eab9
-  - SS-05726b5486f2
-  - SS-6baf350e513f
-  - SS-3a1728bc53e9
-  - VMESS-0e7c531d2696
-  - SS-4964f2f90fd3
-  - SS-f56a46cdb266
-  - SS-e4891f040b2d
-  - VMESS-9232f19ca78d
-  - SS-fc28683d087b
-  - SS-c872ac151609
-  - SS-2e5648c54f12
   - SS-cff500f5cf29
-  - SS-90e7ced46e96
   - SS-436624e2ee19
+  - SS-90e7ced46e96
   - SS-9d1044c36d88
-  - SS-e252d42bbc16
-  - SS-513f4bdcb852
+  - VMESS-0968651672ea
+  - SS-316955220d8b
+  - SS-894c6f0783be
+  - SS-2b6511b7421a
   - SS-6edccc37290c
-  - SS-512f050aa579
-  - SS-1981ac79af4f
-  - SS-0a84d14b5d3c
-  - SS-32889d70171f
-  - SS-85003718d17b
-  - SS-e69beb28aba2
-  - SS-e5df8a61beb8
-  - SS-14d88f46ae71
-  - SS-7bea110ac09f
-  - SS-f52b09ee3a96
-  - SS-1d993c00fa4f
-  - SS-0c454e9ec16d
-  - SS-6d457e800350
-  - SS-90a568ec00c7
-  - SS-73337896c036
-  - SS-7ae6939feee8
-  - VMESS-a86291d4ebf5
-  - SS-2b01c1a7a5d6
-  - SS-b6859b333e3e
-  - SS-56a0edbbfea6
-  - SS-b7029cc358dd
+  - SS-793635766ef1
+  - SS-91efd066a8b2
+  - SS-1f2ff8d0e648
+  - SS-6ee7dddd6261
+  - SS-513f4bdcb852
+  - SS-8f375ac5803f
+  - SS-2e5648c54f12
+  - SS-47517da612ee
+  - SS-9d547e65eab9
+  - SS-84f96d101af2
+  - SS-9445f35dbbed
+  - SS-7a3812c7c5df
+  - SS-a78fe6aeb728
+  - SS-569af469695d
+  - SS-3a1728bc53e9
+  - SS-431081f33797
+  - SS-f0aff5d44fae
+  - SS-6baf350e513f
+  - SS-0489c025c4d6
+  - SS-8f95b3a219d3
+  - SS-3d5509d0a859
+  - SS-47e06b976788
+  - SS-d94bf29dae94
+  - SS-4964f2f90fd3
   - SS-69de6332fcdc
+  - SS-56a0edbbfea6
+  - SS-b6859b333e3e
+  - SS-e9d3259fec64
+  - SS-27f5e7a05af0
+  - SS-6e42d88a9c3a
+  - SS-b7029cc358dd
+  - SS-789ca81c8d61
+  - SS-cd748497bf98
+  - SS-7ae6939feee8
+  - SS-2b01c1a7a5d6
+  - SS-8a164099df0c
+  - SS-e4836638850b
+  - SS-73337896c036
+  - SS-918287ccc386
+  - VMESS-e364991ab334
+  - SS-c9a0cc7f45a6
+  - SS-f52b09ee3a96
+  - SS-a2854e4735ca
+  - SS-25dd6d2a9a81
+  - SS-7bea110ac09f
+  - SS-f2fbe24770c3
+  - SS-0a84d14b5d3c
+  - SS-858829130fae
+  - SS-e5df8a61beb8
+  - SS-90a568ec00c7
+  - SS-14d88f46ae71
+  - SS-1981ac79af4f
+  - SS-6fe7cf9b6c17
+  - SS-512f050aa579
 - name: Proxies
   type: select
   proxies:
   - 自动选择
-  - VMESS-6c6c42a941de
   - VMESS-71d12764defc
-  - VMESS-2ce626db0534
-  - VMESS-306b79ec5055
-  - VMESS-83dacd205b9b
-  - VMESS-92e83bb4a0e8
-  - VMESS-d53d64d9fe6c
-  - SS-1f2ff8d0e648
-  - SS-f9a0f6124e32
-  - VMESS-ac943d007241
-  - SS-894c6f0783be
   - VMESS-5945a173af90
-  - VMESS-6b1a9673a6fe
-  - SS-8f375ac5803f
-  - VMESS-199c2a0ba9e0
-  - SS-6ee7dddd6261
-  - VMESS-2af842136a40
-  - SS-84f96d101af2
-  - SS-316955220d8b
-  - SS-2b6511b7421a
-  - SS-793635766ef1
   - VMESS-ed8f949e00b5
-  - SS-91efd066a8b2
-  - SS-569af469695d
-  - SS-47517da612ee
-  - SS-7a3812c7c5df
-  - SS-9445f35dbbed
-  - SS-47e06b976788
+  - VMESS-306b79ec5055
+  - VMESS-950bc4844405
+  - VMESS-92e83bb4a0e8
+  - SS-698e212810cb
+  - SS-e252d42bbc16
   - SS-75b7971c282e
   - VMESS-064b072dff01
-  - SS-3d5509d0a859
-  - SS-431081f33797
-  - SS-8f95b3a219d3
-  - SS-f0aff5d44fae
-  - SS-698e212810cb
-  - SS-d94bf29dae94
-  - VMESS-0968651672ea
+  - SS-e4891f040b2d
+  - SS-05726b5486f2
+  - SS-c872ac151609
+  - SS-f56a46cdb266
+  - SS-fc28683d087b
   - SS-c0862e2e0724
   - SS-e495d662abac
-  - SS-9d547e65eab9
-  - SS-05726b5486f2
-  - SS-6baf350e513f
-  - SS-3a1728bc53e9
-  - VMESS-0e7c531d2696
-  - SS-4964f2f90fd3
-  - SS-f56a46cdb266
-  - SS-e4891f040b2d
-  - VMESS-9232f19ca78d
-  - SS-fc28683d087b
-  - SS-c872ac151609
-  - SS-2e5648c54f12
   - SS-cff500f5cf29
-  - SS-90e7ced46e96
   - SS-436624e2ee19
+  - SS-90e7ced46e96
   - SS-9d1044c36d88
-  - SS-e252d42bbc16
-  - SS-513f4bdcb852
+  - VMESS-0968651672ea
+  - SS-316955220d8b
+  - SS-894c6f0783be
+  - SS-2b6511b7421a
   - SS-6edccc37290c
-  - SS-512f050aa579
-  - SS-1981ac79af4f
-  - SS-0a84d14b5d3c
-  - SS-32889d70171f
-  - SS-85003718d17b
-  - SS-e69beb28aba2
-  - SS-e5df8a61beb8
-  - SS-14d88f46ae71
-  - SS-7bea110ac09f
-  - SS-f52b09ee3a96
-  - SS-1d993c00fa4f
-  - SS-0c454e9ec16d
-  - SS-6d457e800350
-  - SS-90a568ec00c7
-  - SS-73337896c036
-  - SS-7ae6939feee8
-  - VMESS-a86291d4ebf5
-  - SS-2b01c1a7a5d6
-  - SS-b6859b333e3e
-  - SS-56a0edbbfea6
-  - SS-b7029cc358dd
+  - SS-793635766ef1
+  - SS-91efd066a8b2
+  - SS-1f2ff8d0e648
+  - SS-6ee7dddd6261
+  - SS-513f4bdcb852
+  - SS-8f375ac5803f
+  - SS-2e5648c54f12
+  - SS-47517da612ee
+  - SS-9d547e65eab9
+  - SS-84f96d101af2
+  - SS-9445f35dbbed
+  - SS-7a3812c7c5df
+  - SS-a78fe6aeb728
+  - SS-569af469695d
+  - SS-3a1728bc53e9
+  - SS-431081f33797
+  - SS-f0aff5d44fae
+  - SS-6baf350e513f
+  - SS-0489c025c4d6
+  - SS-8f95b3a219d3
+  - SS-3d5509d0a859
+  - SS-47e06b976788
+  - SS-d94bf29dae94
+  - SS-4964f2f90fd3
   - SS-69de6332fcdc
+  - SS-56a0edbbfea6
+  - SS-b6859b333e3e
+  - SS-e9d3259fec64
+  - SS-27f5e7a05af0
+  - SS-6e42d88a9c3a
+  - SS-b7029cc358dd
+  - SS-789ca81c8d61
+  - SS-cd748497bf98
+  - SS-7ae6939feee8
+  - SS-2b01c1a7a5d6
+  - SS-8a164099df0c
+  - SS-e4836638850b
+  - SS-73337896c036
+  - SS-918287ccc386
+  - VMESS-e364991ab334
+  - SS-c9a0cc7f45a6
+  - SS-f52b09ee3a96
+  - SS-a2854e4735ca
+  - SS-25dd6d2a9a81
+  - SS-7bea110ac09f
+  - SS-f2fbe24770c3
+  - SS-0a84d14b5d3c
+  - SS-858829130fae
+  - SS-e5df8a61beb8
+  - SS-90a568ec00c7
+  - SS-14d88f46ae71
+  - SS-1981ac79af4f
+  - SS-6fe7cf9b6c17
+  - SS-512f050aa579
 rules:
 - GEOIP,LAN,DIRECT,no-resolve
 - DOMAIN,youtubei.googleapis.com,YouTube
